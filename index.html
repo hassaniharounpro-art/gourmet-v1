@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gourmet Tsingtao 青方澤 | Restaurant Artisanal Chinois Paris 13</title>
+  <meta name="description" content="Spécialités artisanales du Shandong et de Qingdao préparées à la main au cœur du 13ème arrondissement de Paris. Raviolis faits maison, nouilles et plats savoureux.">
+  
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Custom Inverting Cursor -->
+  <div class="custom-cursor"></div>
+
+  <!-- Page Wrapper for Overflow Containment -->
+  <div class="page-wrapper">
+
+
+    <!-- Header & Navigation Bar -->
+    <header class="site-header">
+      <div class="container nav-container">
+        <a href="#hero" class="brand-logo">
+          <div class="brand-icon">青</div>
+          <div class="brand-name-group">
+            <span class="brand-title">Gourmet Tsingtao</span>
+            <span class="brand-subtitle">青方澤 · PARIS 13</span>
+          </div>
+        </a>
+
+        <nav>
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="#about" class="nav-link" data-fr="Notre Histoire" data-en="About Us">Notre Histoire</a></li>
+            <li><a href="#reviews" class="nav-link" data-fr="Avis Clients" data-en="Reviews">Avis Clients</a></li>
+            <li><a href="#menu" class="nav-link" data-fr="La Carte" data-en="Menu">La Carte</a></li>
+            <li><a href="#contact" class="nav-link" data-fr="Contact & Accès" data-en="Contact Us">Contact & Accès</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <!-- Skiper26 Yin-Yang Theme Toggle Button -->
+          <button id="theme-toggle" class="theme-toggle-yin-yang" aria-label="Toggle Theme">
+            <svg viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg" class="yin-yang-svg">
+              <g class="yin-yang-inner">
+                <path d="M120 67.5C149.25 67.5 172.5 90.75 172.5 120C172.5 149.25 149.25 172.5 120 172.5" fill="var(--bg-primary)"/>
+                <path d="M120 67.5C90.75 67.5 67.5 90.75 67.5 120C67.5 149.25 90.75 172.5 120 172.5" fill="var(--text-primary)"/>
+              </g>
+              <path class="yin-yang-outer" d="M120 3.75C55.5 3.75 3.75 55.5 3.75 120C3.75 184.5 55.5 236.25 120 236.25C184.5 236.25 236.25 184.5 236.25 120C236.25 55.5 184.5 3.75 120 3.75ZM120 214.5V172.5C90.75 172.5 67.5 149.25 67.5 120C67.5 90.75 90.75 67.5 120 67.5V25.5C172.5 25.5 214.5 67.5 214.5 120C214.5 172.5 172.5 214.5 120 214.5Z" fill="var(--text-primary)"/>
+            </svg>
+          </button>
+          
+          <button id="lang-toggle" class="lang-btn" aria-label="Toggle Language">EN</button>
+
+          <button id="mobile-toggle" class="mobile-toggle" aria-label="Open Mobile Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section (Featuring InkBleed Exclusive Hook Title) -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-content reveal-on-scroll">
+          <div class="hero-badge">
+            <i class="fas fa-utensils"></i>
+            <span data-fr="Cuisine Artisanale Fait Maison" data-en="Authentic Handmade Gastronomy">Cuisine Artisanale Fait Maison</span>
+          </div>
+          
+          <!-- Hero Main Hook Heading -->
+          <h1 class="hero-title" id="hero-title"
+              data-fr="Gourmet Tsingtao, l'authenticité du Shandong"
+              data-en="Gourmet Tsingtao, Shandong Gastronomy Craft">
+            Gourmet Tsingtao, l'authenticité du Shandong
+          </h1>
+
+          <p class="hero-subtext" data-fr="L'authenticité de la cuisine artisanale du Shandong au cœur de Paris. Raviolis et nouilles façonnés à la main." data-en="Authentic handmade Shandong & Qingdao gastronomy in the heart of Paris. Fresh dumplings crafted daily.">
+            L'authenticité de la cuisine artisanale du Shandong au cœur de Paris. Raviolis et nouilles façonnés à la main.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#menu" class="btn-primary">
+              <i class="fas fa-book-open"></i>
+              <span data-fr="Voir le Menu" data-en="View Menu">Voir le Menu</span>
+            </a>
+            <a href="#contact" class="btn-secondary">
+              <i class="fas fa-location-dot"></i>
+              <span data-fr="Venir au Restaurant" data-en="Find Us">Venir au Restaurant</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Floating Corner Review CTA -->
+    <a href="https://maps.google.com/?q=12+Rue+Dunois+75013+Paris" target="_blank" rel="noopener" class="floating-review-cta">
+      <i class="fas fa-star"></i>
+      <span data-fr="Laisser un avis" data-en="Leave Review">Laisser un avis</span>
+    </a>
+
+    <!-- About Us Section -->
+    <section id="about" class="section-padding">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image-card reveal-on-scroll">
+            <img src="Gourmet_Tsingtao_Facade.jpg" alt="Devanture Gourmet Tsingtao 青方澤" class="about-image">
+          </div>
+
+          <div class="about-content reveal-on-scroll">
+            <div class="section-tag" data-fr="Notre Histoire" data-en="Our Story">Notre Histoire</div>
+            <h2 class="section-title" data-fr="Un savoir-faire familial authentique" data-en="Genuine Family Craftsmanship">Un savoir-faire familial authentique</h2>
+            
+            <p data-fr="Fondé et dirigé par un couple chaleureux originaire du Shandong, le Gourmet Tsingtao (青方澤) est une véritable pépite culinaire nichée au cœur du 13ème arrondissement de Paris." data-en="Founded and operated by a warm husband and wife team from Shandong, Gourmet Tsingtao (青方澤) is a genuine culinary gem nestled in Paris's 13th arrondissement.">
+              Fondé et dirigé par un couple chaleureux originaire du Shandong, le Gourmet Tsingtao (青方澤) est une véritable pépite culinaire nichée au cœur du 13ème arrondissement de Paris.
+            </p>
+            <p data-fr="Sous les yeux des convives, nos chefs pétrissent et façonnent à la main les raviolis, nouilles et pains traditionnels avec des ingrédients frais, pour une expérience gustative réconfortante et généreuse." data-en="Right before guests' eyes, our founders hand-roll dumplings, noodles, and traditional bread with fresh ingredients for a comforting and generous dining experience.">
+              Sous les yeux des convives, nos chefs pétrissent et façonnent à la main les raviolis, nouilles et pains traditionnels avec des ingrédients frais, pour une expérience gustative réconfortante et généreuse.
+            </p>
+
+            <div class="about-features">
+              <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-hand-sparkles"></i></div>
+                <div class="feature-title" data-fr="100% Fait Maison" data-en="100% Homemade">100% Fait Maison</div>
+                <div class="feature-desc" data-fr="Raviolis et nouilles fraîchement préparés à la main." data-en="Freshly hand-rolled dumplings & noodles daily.">Raviolis et nouilles fraîchement préparés à la main.</div>
+              </div>
+              <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-heart"></i></div>
+                <div class="feature-title" data-fr="Accueil Chaleureux" data-en="Warm Welcome">Accueil Chaleureux</div>
+                <div class="feature-desc" data-fr="Service attentionné dans une ambiance familiale." data-en="Attentive service in a comforting atmosphere.">Service attentionné dans une ambiance familiale.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Review Carousel -->
+    <section id="reviews" class="section-padding reviews-section">
+      <div class="container">
+        <div style="text-align: center; margin-bottom: 40px;" class="reveal-on-scroll">
+          <div class="section-tag" data-fr="Témoignages Clients" data-en="Customer Reviews">Témoignages Clients</div>
+          <h2 class="section-title" data-fr="Ce que disent nos convives" data-en="What Our Guests Say">Ce que disent nos convives</h2>
+          <p class="section-subtitle" style="margin: 0 auto;" data-fr="Des avis authentiques récoltés sur Google et les guides parisiens." data-en="Authentic feedback collected from Google Maps & Paris guides.">Des avis authentiques récoltés sur Google et les guides parisiens.</p>
+        </div>
+
+        <div class="carousel-wrapper reveal-on-scroll">
+          <div class="carousel-track" id="reviews-track">
+            
+            <!-- Card 1 -->
+            <div class="review-card">
+              <div>
+                <div class="review-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="review-quote" data-fr="« Une de mes pépites chinoises du 13ème... Tout y est très bon, préparé maison par un couple aussi gentil que doué ! »" data-en="“One of my favorite Chinese spots in the 13th... Everything is delicious, freshly homemade by a couple as kind as they are talented!”">
+                  « Une de mes pépites chinoises du 13ème... Tout y est très bon, préparé maison par un couple aussi gentil que doué ! »
+                </p>
+              </div>
+              <div class="review-author">
+                <div class="author-avatar">M</div>
+                <div class="author-info">
+                  <span class="author-name">Marie L.</span>
+                  <span class="author-source" data-fr="Avis Google vérifié" data-en="Verified Google Review">Avis Google vérifié</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="review-card">
+              <div>
+                <div class="review-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="review-quote" data-fr="« Accueil souriant, tous nos plats sont succulents : aubergine à l'ail, raviolis boeuf ciboulette, bar à la vapeur... Spécialités de Shandong authentiques. »" data-en="“Smiling welcome, every dish is succulent: garlic eggplant, beef chive dumplings, steamed seabass... Authentic Shandong cuisine.”">
+                  « Accueil souriant, tous nos plats sont succulents : aubergine à l'ail, raviolis boeuf ciboulette, bar à la vapeur... Spécialités de Shandong authentiques. »
+                </p>
+              </div>
+              <div class="review-author">
+                <div class="author-avatar">A</div>
+                <div class="author-info">
+                  <span class="author-name">Alexandre D.</span>
+                  <span class="author-source" data-fr="Avis Google vérifié" data-en="Verified Google Review">Avis Google vérifié</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="review-card">
+              <div>
+                <div class="review-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="review-quote" data-fr="« Cuisine faite maison, les propriétaires sont sympathiques et quand vous avez de la chance, vous pouvez les voir préparer à la main les raviolis ! »" data-en="“Homemade cooking, the owners are friendly and when you're lucky, you can watch them handcrafting the dumplings right in front of you!”">
+                  « Cuisine faite maison, les propriétaires sont sympathiques et quand vous avez de la chance, vous pouvez les voir préparer à la main les raviolis ! »
+                </p>
+              </div>
+              <div class="review-author">
+                <div class="author-avatar">S</div>
+                <div class="author-info">
+                  <span class="author-name">Sophie T.</span>
+                  <span class="author-source" data-fr="Avis Google vérifié" data-en="Verified Google Review">Avis Google vérifié</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="review-card">
+              <div>
+                <div class="review-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="review-quote" data-fr="« Excellent ! Petit restaurant aux plats délicieux... L'ambiance est réconfortante et familiale. Un incontournable du quartier. »" data-en="“Excellent! Cozy restaurant with exquisite dishes... Warm and comforting family vibe. A true neighborhood favorite.”">
+                  « Excellent ! Petit restaurant aux plats délicieux... L'ambiance est réconfortante et familiale. Un incontournable du quartier. »
+                </p>
+              </div>
+              <div class="review-author">
+                <div class="author-avatar">J</div>
+                <div class="author-info">
+                  <span class="author-name">Julien B.</span>
+                  <span class="author-source" data-fr="Avis Google vérifié" data-en="Verified Google Review">Avis Google vérifié</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="carousel-controls" id="carousel-dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categorized Menu Section -->
+    <section id="menu" class="section-padding">
+      <div class="container">
+        <div style="text-align: center; margin-bottom: 32px;" class="reveal-on-scroll">
+          <div class="section-tag" data-fr="La Carte du Restaurant" data-en="Our Restaurant Menu">La Carte du Restaurant</div>
+          <h2 class="section-title" data-fr="Spécialités Artisanales & Tarifs" data-en="Handcrafted Dishes & Pricing">Spécialités Artisanales & Tarifs</h2>
+          <p class="section-subtitle" style="margin: 0 auto;" data-fr="Découvrez nos créations préparées à la commande." data-en="Explore our freshly cooked authentic dishes.">Découvrez nos créations préparées à la commande.</p>
+        </div>
+
+        <!-- Menu Category Filter Tabs -->
+        <div class="menu-tabs reveal-on-scroll">
+          <button class="menu-tab-btn active" data-category="all" data-fr="Tous les Plats" data-en="All Dishes">Tous les Plats</button>
+          <button class="menu-tab-btn" data-category="dumplings" data-fr="Raviolis Maison" data-en="Handmade Dumplings">Raviolis Maison</button>
+          <button class="menu-tab-btn" data-category="starters" data-fr="Entrées" data-en="Starters">Entrées</button>
+          <button class="menu-tab-btn" data-category="mains" data-fr="Plats & Spécialités" data-en="Main Courses">Plats & Spécialités</button>
+          <button class="menu-tab-btn" data-category="veggies" data-fr="Légumes" data-en="Vegetables">Légumes</button>
+          <button class="menu-tab-btn" data-category="formulas" data-fr="Menus Midi" data-en="Lunch Formulas">Menus Midi</button>
+        </div>
+
+        <div class="menu-grid">
+          <!-- Lunch Formulas Banner -->
+          <div class="formula-banner menu-card reveal-on-scroll" data-category="formulas">
+            <div>
+              <span class="menu-item-code">FORMULE A</span>
+              <h3 class="menu-item-name" style="font-size: 1.4rem;" data-fr="Menu Raviolis / Nouilles + Plat au Choix" data-en="Dumpling / Noodle + Main Combo">Menu Raviolis / Nouilles + Plat au Choix</h3>
+              <p class="menu-item-desc" style="margin-top: 8px;" data-fr="Servi avec boisson ou entrée du jour. Disponible tous les midis de semaine." data-en="Served with drink or starter of the day. Available weekday lunches.">Servi avec boisson ou entrée du jour. Disponible tous les midis de semaine.</p>
+            </div>
+            <div style="text-align: right; display: flex; flex-direction: column; justify-content: center; align-items: flex-end;">
+              <span class="menu-item-price">14,80 €</span>
+            </div>
+          </div>
+
+          <div class="formula-banner menu-card reveal-on-scroll" data-category="formulas">
+            <div>
+              <span class="menu-item-code">FORMULE B</span>
+              <h3 class="menu-item-name" style="font-size: 1.4rem;" data-fr="Menu Express Midi (Entrée + Plat)" data-en="Express Lunch Set (Starter + Main)">Menu Express Midi (Entrée + Plat)</h3>
+              <p class="menu-item-desc" style="margin-top: 8px;" data-fr="Entrée au choix + Plat du jour réconfortant fait maison." data-en="Choice starter + Comforting homemade dish of the day.">Entrée au choix + Plat du jour réconfortant fait maison.</p>
+            </div>
+            <div style="text-align: right; display: flex; flex-direction: column; justify-content: center; align-items: flex-end;">
+              <span class="menu-item-price">10,80 €</span>
+            </div>
+          </div>
+
+          <!-- Handmade Dumplings -->
+          <div class="menu-card reveal-on-scroll" data-category="dumplings">
+            <div>
+              <div class="menu-card-header">
+                <div>
+                  <span class="menu-item-code">A1</span>
+                  <h3 class="menu-item-name" data-fr="Raviolis Grillés (10 pcs) <span class='menu-item-cn'>煎饺 / 锅贴</span>" data-en="Pan-Fried Dumplings (10 pcs) <span class='menu-item-cn'>煎饺 / 锅贴</span>">
+                    Raviolis Grillés (10 pcs) <span class="menu-item-cn">煎饺 / 锅贴</span>
+                  </h3>
+                </div>
+                <span class="menu-item-price">11,00 €</span>
+              </div>
+              <p class="menu-item-desc" data-fr="Raviolis artisanaux dorés et croustillants à la poêle, farce au choix (porc, bœuf ciboulette ou légumes)." data-en="Crispy golden pan-fried handmade dumplings with choice filling (pork, beef & chives, or veg).">
+                Raviolis artisanaux dorés et croustillants à la poêle, farce au choix (porc, bœuf ciboulette ou légumes).
+              </p>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-on-scroll" data-category="dumplings">
+            <div>
+              <div class="menu-card-header">
+                <div>
+                  <span class="menu-item-code">A2</span>
+                  <h3 class="menu-item-name" data-fr="Raviolis Vapeur / Pochés (10 pcs) <span class='menu-item-cn'>蒸饺 / 水饺</span>" data-en="Steamed / Boiled Dumplings (10 pcs) <span class='menu-item-cn'>蒸饺 / 水饺</span>">
+                    Raviolis Vapeur / Pochés (10 pcs) <span class="menu-item-cn">蒸饺 / 水饺</span>
+                  </h3>
+                </div>
+                <span class="menu-item-price">11,00 €</span>
+              </div>
+              <p class="menu-item-desc" data-fr="Raviolis traditionnels cuits à la vapeur, pâte fine et farce juteuse faite maison." data-en="Traditional steamed dumplings with delicate wrapping and juicy homemade filling.">
+                Raviolis traditionnels cuits à la vapeur, pâte fine et farce juteuse faite maison.
+              </p>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-on-scroll" data-category="dumplings">
+            <div>
+              <div class="menu-card-header">
+                <div>
+                  <span class="menu-item-code">B3</span>
+                  <h3 class="menu-item-name" data-fr="Raviolis Sel & Poivre <span class='menu-item-cn'>椒盐饺子</span>" data-en="Salt & Pepper Crispy Dumplings <span class='menu-item-cn'>椒盐饺子</span>">
+                    Raviolis Sel & Poivre <span class="menu-item-cn">椒盐饺子</span>
+                  </h3>
+                </div>
+                <span class="menu-item-price">13,00 €</span>
+              </div>
+              <p class="menu-item-desc" data-fr="Spécialité croustillante assaisonnée au sel de Sichuan, poivre et aromates frais." data-en="Crispy signature dumplings seasoned with Sichuan pepper salt and fresh herbs.">
+                Spécialité croustillante assaisonnée au sel de Sichuan, poivre et aromates frais.
+              </p>
+            </div>
+          </div>
+
+          <!-- Starters -->
+          <div class="menu-card reveal-on-scroll" data-category="starters">
+            <div>
+              <div class="menu-card-header">
+                <div>
+                  <span class="menu-item-code">A1</span>
+                  <h3 class="menu-item-name" data-fr="Soupe Wonton <span class='menu-item-cn'>云吞汤</span>" data-en="Wonton Soup <span class='menu-item-cn'>云吞汤</span>">
+                    Soupe Wonton <span class="menu-item-cn">云吞汤</span>
+                  </h3>
+                </div>
+                <span class="menu-item-price">4,00 €</span>
+              </div>
+              <p class="menu-item-desc" data-fr="Bouillon délicat parfumée aux raviolis wontons faits main et ciboule." data-en="Delicate clear broth with handmade wontons and fresh scallions.">
+                Bouillon délicat parfumée aux raviolis wontons faits main et ciboule.
+              </p>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-on-scroll" data-category="starters">
+            <div>
+              <div class="menu-card-header">
+                <div>
+                  <span class="menu-item-code">A2</span>
+                  <h3 class="menu-item-name" data-fr="Nems aux Légumes <span class='menu-item-cn'>炸春卷</span>" data-en="Crispy Vegetable Spring Rolls <span class='menu-item-cn'>炸春卷</span>">
+                    Nems aux Légumes <span class="menu-item-cn">炸春卷</span>
+                  </h3>
+                </div>
+                <span class="menu-item-price">3,00 €</span>
+              </div>
+              <p class="menu-item-desc" data-fr="Rouleaux de printemps dorés et croustillants farcis aux légumes frais." data-en="Golden crispy spring rolls stuffed with fresh vegetables.">
+                Rouleaux de printemps dorés et croustillants farcis aux légumes frais.
+              </p>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-on-scroll" data-category="starters">
+            <div>
+              <div class="menu-card-header">
+                <div>
+                  <span class="menu-item-code">B3</span>
+                  <h3 class="menu-item-name" data-fr="Calamars Sel & Poivre <span class='menu-item-cn'>椒盐鱿鱼</span>" data-en="Salt & Pepper Calamari <span class='menu-item-cn'>椒盐鱿鱼</span>">
+                    Calamars Sel & Poivre <span class="menu-item-cn">椒盐鱿鱼</span>
+                  </h3>
+                </div>
+                <span class="menu-item-price">4,00 €</span>
+              </div>
+              <p class="menu-item-desc" data-fr="Calamars tendres sautés au sel de Sichuan, ail et piment doux." data-en="Tender calamari tossed with Sichuan salt, garlic, and sweet pepper.">
+                Calamars tendres sautés au sel de Sichuan, ail et piment doux.
+              </p>
+            </div>
+          </div>
+
+          <!-- Main Courses -->
+          <div class="menu-card reveal-on-scroll" data-category="mains">
+            <div>
+              <div class="menu-card-header">
+                <div>
+                  <span class="menu-item-code">P1</span>
+                  <h3 class="menu-item-name" data-fr="Marmite Piquante Poisson & Tofu <span class='menu-item-cn'>鱼片豆腐</span>" data-en="Spicy Fish & Tofu Claypot <span class='menu-item-cn'>鱼片豆腐</span>">
+                    Marmite Piquante Poisson & Tofu <span class="menu-item-cn">鱼片豆腐</span>
+                  </h3>
+                </div>
+                <span class="menu-item-price">14,00 €</span>
+              </div>
+              <p class="menu-item-desc" data-fr="Filet de poisson tendre mi-mijoté au piment de Sichuan, tofu doux et chou croquant." data-en="Tender fish filet simmered with Sichuan chili, soft tofu, and crisp cabbage.">
+                Filet de poisson tendre mi-mijoté au piment de Sichuan, tofu doux et chou croquant.
+              </p>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-on-scroll" data-category="mains">
+            <div>
+              <div class="menu-card-header">
+                <div>
+                  <span class="menu-item-code">P3</span>
+                  <h3 class="menu-item-name" data-fr="Crevettes Croustillantes Géantes <span class='menu-item-cn'>脆皮大虾</span>" data-en="Crispy Giant Prawns <span class='menu-item-cn'>脆皮大虾</span>">
+                    Crevettes Croustillantes Géantes <span class="menu-item-cn">脆皮大虾</span>
+                  </h3>
+                </div>
+                <span class="menu-item-price">12,00 €</span>
+              </div>
+              <p class="menu-item-desc" data-fr="Grandes crevettes poêlées croustillantes et enrobées d'épices parfumées." data-en="Crispy pan-fried large prawns tossed in fragrant Shandong spices.">
+                Grandes crevettes poêlées croustillantes et enrobées d'épices parfumées.
+              </p>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-on-scroll" data-category="mains">
+            <div>
+              <div class="menu-card-header">
+                <div>
+                  <span class="menu-item-code">PS</span>
+                  <h3 class="menu-item-name" data-fr="Nouilles Sautées au Bœuf <span class='menu-item-cn'>牛肉炒面</span>" data-en="Stir-Fried Beef Noodles <span class='menu-item-cn'>牛肉炒面</span>">
+                    Nouilles Sautées au Bœuf <span class="menu-item-cn">牛肉炒面</span>
+                  </h3>
+                </div>
+                <span class="menu-item-price">14,00 €</span>
+              </div>
+              <p class="menu-item-desc" data-fr="Nouilles fraîches façonnées maison sautées au wok avec bœuf tendre et légumes." data-en="Fresh homemade noodles stir-fried in a wok with tender beef and crisp veggies.">
+                Nouilles fraîches façonnées maison sautées au wok avec bœuf tendre et légumes.
+              </p>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-on-scroll" data-category="mains">
+            <div>
+              <div class="menu-card-header">
+                <div>
+                  <span class="menu-item-code">PT</span>
+                  <h3 class="menu-item-name" data-fr="Travers de Porc Aigre-Doux <span class='menu-item-cn'>糖醋排骨</span>" data-en="Sweet & Sour Pork Ribs <span class='menu-item-cn'>糖醋排骨</span>">
+                    Travers de Porc Aigre-Doux <span class="menu-item-cn">糖醋排骨</span>
+                  </h3>
+                </div>
+                <span class="menu-item-price">15,00 €</span>
+              </div>
+              <p class="menu-item-desc" data-fr="Travers de porc caramélisés dans une sauce aigre-douce traditionnelle de Qingdao." data-en="Caramelized pork ribs glazed in traditional Qingdao sweet and sour sauce.">
+                Travers de porc caramélisés dans une sauce aigre-douce traditionnelle de Qingdao.
+              </p>
+            </div>
+          </div>
+
+          <!-- Vegetables -->
+          <div class="menu-card reveal-on-scroll" data-category="veggies">
+            <div>
+              <div class="menu-card-header">
+                <div>
+                  <span class="menu-item-code">JF</span>
+                  <h3 class="menu-item-name" data-fr="Aubergines Braisées à l'Ail & Porc <span class='menu-item-cn'>干锅肉碎</span>" data-en="Braised Garlic Eggplant & Pork <span class='menu-item-cn'>干锅肉碎</span>">
+                    Aubergines Braisées à l'Ail & Porc <span class="menu-item-cn">干锅肉碎</span>
+                  </h3>
+                </div>
+                <span class="menu-item-price">6,00 €</span>
+              </div>
+              <p class="menu-item-desc" data-fr="Aubergines fondantes mijotées à l'ail, soja et porc haché parfumée." data-en="Melt-in-mouth eggplant braised with garlic, soy, and minced pork.">
+                Aubergines fondantes mijotées à l'ail, soja et porc haché parfumée.
+              </p>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-on-scroll" data-category="veggies">
+            <div>
+              <div class="menu-card-header">
+                <div>
+                  <span class="menu-item-code">JZ</span>
+                  <h3 class="menu-item-name" data-fr="Mapo Tofu Traditionnel <span class='menu-item-cn'>麻婆豆腐</span>" data-en="Traditional Mapo Tofu <span class='menu-item-cn'>麻婆豆腐</span>">
+                    Mapo Tofu Traditionnel <span class="menu-item-cn">麻婆豆腐</span>
+                  </h3>
+                </div>
+                <span class="menu-item-price">5,60 €</span>
+              </div>
+              <p class="menu-item-desc" data-fr="Tofu tendre mijoté dans une sauce épicée au poivre de Sichuan." data-en="Soft tofu simmered in spicy Sichuan pepper sauce.">
+                Tofu tendre mijoté dans une sauce épicée au poivre de Sichuan.
+              </p>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-on-scroll" data-category="veggies">
+            <div>
+              <div class="menu-card-header">
+                <div>
+                  <span class="menu-item-code">JT</span>
+                  <h3 class="menu-item-name" data-fr="Poêlée de Légumes de Saison <span class='menu-item-cn'>炒杂菜</span>" data-en="Stir-Fried Seasonal Vegetables <span class='menu-item-cn'>炒杂菜</span>">
+                    Poêlée de Légumes de Saison <span class="menu-item-cn">炒杂菜</span>
+                  </h3>
+                </div>
+                <span class="menu-item-price">4,00 €</span>
+              </div>
+              <p class="menu-item-desc" data-fr="Méli-mélo de légumes croquants sautés minute au wok." data-en="Fresh medley of seasonal crunchy vegetables wok-fried to order.">
+                Méli-mélo de légumes croquants sautés minute au wok.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Us & Location Section -->
+    <section id="contact" class="section-padding contact-section">
+      <div class="container">
+        <div style="text-align: center; margin-bottom: 48px;" class="reveal-on-scroll">
+          <div class="section-tag" data-fr="Contact & Réservations" data-en="Contact Us & Location">Contact & Réservations</div>
+          <h2 class="section-title" data-fr="Venez dégustez nos spécialités" data-en="Come Taste Our Specialties">Venez dégustez nos spécialités</h2>
+          <p class="section-subtitle" style="margin: 0 auto;" data-fr="Au cœur du 13ème arrondissement de Paris, sur place ou à emporter." data-en="In the heart of Paris 13th, dine-in or takeaway available.">Au cœur du 13ème arrondissement de Paris, sur place ou à emporter.</p>
+        </div>
+
+        <div class="location-grid">
+          <div class="info-card reveal-on-scroll">
+            <div class="info-item">
+              <div class="info-icon"><i class="fas fa-location-dot"></i></div>
+              <div class="info-text">
+                <h4 data-fr="Adresse" data-en="Address">Adresse</h4>
+                <p>12 Rue Dunois, 75013 Paris<br><span style="font-size: 0.88rem; opacity: 0.85;" data-fr="(Métro Chevaleret / Jeanne d'Arc)" data-en="(Metro Chevaleret / Jeanne d'Arc)">(Métro Chevaleret / Jeanne d'Arc)</span></p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fas fa-clock"></i></div>
+              <div class="info-text">
+                <h4 data-fr="Horaires d'ouverture" data-en="Opening Hours">Horaires d'ouverture</h4>
+                <p data-fr="Midi : 12:00 – 14:30<br>Soir : 19:00 – 22:30<br><strong style='color: var(--accent-gold);'>Fermé le Mardi</strong>" data-en="Lunch: 12:00 – 14:30<br>Dinner: 19:00 – 22:30<br><strong style='color: var(--accent-gold);'>Closed Tuesdays</strong>">
+                  Midi : 12:00 – 14:30<br>Soir : 19:00 – 22:30<br><strong style="color: var(--accent-gold);">Fermé le Mardi</strong>
+                </p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fas fa-phone"></i></div>
+              <div class="info-text">
+                <h4 data-fr="Téléphone & Réservations" data-en="Phone & Reservations">Téléphone & Réservations</h4>
+                <p data-fr="Pour réserver une table ou commander à emporter :" data-en="To reserve a table or order takeaway:">Pour réserver une table ou commander à emporter :</p>
+                <a href="tel:+33145842888" class="contact-phone">01 45 84 28 88</a>
+              </div>
+            </div>
+
+            <div style="margin-top: 10px; display: flex; gap: 14px; flex-wrap: wrap;">
+              <a href="tel:+33145842888" class="btn-primary" style="padding: 14px 28px; font-size: 0.95rem;">
+                <i class="fas fa-phone"></i>
+                <span data-fr="Appeler le restaurant" data-en="Call Restaurant">Appeler le restaurant</span>
+              </a>
+              <a href="https://maps.google.com/?q=12+Rue+Dunois+75013+Paris" target="_blank" rel="noopener" class="btn-secondary" style="padding: 14px 24px; font-size: 0.95rem;">
+                <i class="fas fa-map-location-dot"></i>
+                <span data-fr="Itinéraire Google Maps" data-en="Google Maps Directions">Itinéraire Google Maps</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="map-container reveal-on-scroll">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2626.542841484218!2d2.3644485768565295!3d48.83402630141673!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e67223e7f09315%3A0x6b1db1efbc8c1aa3!2s12%20Rue%20Dunois%2C%2075013%20Paris!5e0!3m2!1sfr!2sfr!4v1700000000000!5m2!1sfr!2sfr" 
+              class="map-iframe" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Localisation Gourmet Tsingtao 12 Rue Dunois Paris">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <footer class="footer-section">
+      <div class="container">
+        <div class="footer-content-centered">
+          <p class="footer-brand-desc" data-fr="Spécialités artisanales du Shandong et de Qingdao façonnées avec passion au cœur du 13ème arrondissement de Paris." data-en="Handcrafted Shandong & Qingdao gastronomy prepared with passion in Paris's 13th district.">
+            Spécialités artisanales du Shandong et de Qingdao façonnées avec passion au cœur du 13ème arrondissement de Paris.
+          </p>
+          
+          <div class="footer-quick-info">
+            <span>📍 12 Rue Dunois, 75013 Paris</span>
+            <span>📞 <a href="tel:+33145842888">01 45 84 28 88</a></span>
+            <span>🚇 Métro Chevaleret (Ligne 6)</span>
+          </div>
+        </div>
+
+        <!-- Full Width Brand Banner Typography (Strictly Gold #FFCC00) -->
+        <div class="brand-banner-footer">
+          <div class="brand-banner-text">GOURMET TSINGTAO 青島料理</div>
+        </div>
+
+        <p class="copyright-text">
+          © 2026 Gourmet Tsingtao (青方澤). Tous droits réservés.
+        </p>
+      </div>
+    </footer>
+
+  </div><!-- End .page-wrapper -->
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
